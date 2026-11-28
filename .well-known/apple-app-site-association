@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CZ74TW6NX8.com.batonworks.PlantCareLog"],
+        "components": [{ "/": "/sodato-lp/open/*", "comment": "Sodato release labels" }]
+      },
+      {
+        "appIDs": ["CZ74TW6NX8.com.batonworks.PlantCareLog.dev"],
+        "components": [{ "/": "/sodato-lp/open-dev/*", "comment": "Sodato debug labels" }]
+      }
+    ]
+  }
+}
