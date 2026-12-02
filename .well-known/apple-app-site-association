@@ -8,6 +8,14 @@
       {
         "appIDs": ["CZ74TW6NX8.com.batonworks.PlantCareLog.dev"],
         "components": [{ "/": "/sodato-lp/open-dev/*", "comment": "Sodato debug labels" }]
+      },
+      {
+        "appIDs": ["CZ74TW6NX8.com.batonworks.CampGearLog"],
+        "components": [{ "/": "/geardeban-lp/open/*", "comment": "GearDeban release labels" }]
+      },
+      {
+        "appIDs": ["CZ74TW6NX8.com.batonworks.CampGearLog.dev"],
+        "components": [{ "/": "/geardeban-lp/open-dev/*", "comment": "GearDeban debug labels" }]
       }
     ]
   }
